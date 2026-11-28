@@ -5,154 +5,102 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>درس: من سيرة جبرا</title>
   <style>
-    :root { --primary: #1e3a8a; --secondary: #2563eb; --accent: #f59e0b; --bg: #f8fafc; --text: #1e293b; --border: #e2e8f0; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Segoe UI', Tahoma, sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; padding-bottom: 50px; }
-    header { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: #fff; text-align: center; padding: 35px 20px; }
-    header h1 { font-size: 2rem; margin-bottom: 8px; }
-    header p { font-size: 1.05rem; opacity: 0.95; max-width: 750px; margin: 0 auto; }
-    nav { background: #fff; padding: 12px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.08); display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
-    nav button { border: none; cursor: pointer; color: var(--primary); background: #eff6ff; padding: 7px 14px; border-radius: 20px; font-size: 0.95rem; font-weight: 600; font-family: inherit; }
-    nav button:hover { background: var(--secondary); color: #fff; }
-    .container { max-width: 920px; margin: 25px auto; padding: 0 15px; }
-    .card { background: #fff; border-radius: 12px; padding: 24px; margin-bottom: 22px; box-shadow: 0 2px 10px rgba(0,0,0,0.04); border: 1px solid var(--border); scroll-margin-top: 75px; }
-    .card h2 { color: var(--primary); border-right: 5px solid var(--accent); padding-right: 12px; margin-bottom: 16px; font-size: 1.4rem; }
-    .card h3 { color: var(--secondary); margin: 16px 0 10px; font-size: 1.15rem; }
-    .text-box { background: #fffbeb; border: 1px solid #fde68a; border-right: 5px solid var(--accent); padding: 18px; border-radius: 8px; font-size: 1.15rem; text-align: justify; }
-    .box { background: #eff6ff; border-right: 4px solid var(--secondary); padding: 14px; border-radius: 8px; margin-bottom: 12px; }
-    ul { padding-right: 22px; } li { margin-bottom: 6px; }
-    table { width: 100%; border-collapse: collapse; margin: 12px 0; }
-    th, td { border: 1px solid var(--border); padding: 10px 14px; text-align: right; }
-    th { background: var(--primary); color: #fff; } tr:nth-child(even) { background: #f8fafc; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
-    .q-item { border: 1px solid var(--border); border-radius: 8px; padding: 14px; margin-bottom: 12px; background: #fcfcfc; }
-    .q-title { font-weight: bold; color: var(--primary); margin-bottom: 8px; }
-    .btn-ans { background: var(--secondary); color: #fff; border: none; padding: 6px 14px; border-radius: 6px; cursor: pointer; font-size: 0.9rem; }
-    .ans-text { display: none; margin-top: 10px; padding: 10px; background: #dcfce7; color: #166534; border-radius: 6px; font-weight: 600; }
-    footer { text-align: center; color: #64748b; margin-top: 30px; }
+    body { font-family: Tahoma, sans-serif; background: #f4f6f9; color: #1e293b; line-height: 1.8; margin: 0; padding: 15px; }
+    .container { max-width: 850px; margin: auto; }
+    header { background: #1e3a8a; color: #fff; padding: 25px; border-radius: 10px; text-align: center; margin-bottom: 20px; }
+    .card { background: #fff; padding: 20px; border-radius: 10px; margin-bottom: 20px; border: 1px solid #cbd5e1; }
+    h2 { color: #1e3a8a; border-right: 4px solid #f59e0b; padding-right: 10px; margin-top: 0; }
+    h3 { color: #2563eb; margin-bottom: 8px; }
+    .box { background: #eff6ff; padding: 12px; border-radius: 6px; margin-bottom: 10px; border-right: 3px solid #2563eb; }
+    table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px 12px; text-align: right; }
+    th { background: #1e3a8a; color: #fff; }
+    .ans { background: #dcfce7; color: #166534; padding: 6px 10px; border-radius: 5px; font-weight: bold; margin-top: 5px; display: inline-block; }
   </style>
 </head>
 <body>
+<div class="container">
+
   <header>
     <h1>درس: من سيرة جبرا</h1>
-    <p>جبرا إبراهيم جبرا (1920 - 1994) — أديب وناقد ومترجم فلسطيني، يُعد من أبرز الأدباء العرب في القرن العشرين، كتب الرواية والقصة والسيرة الذاتية.</p>
+    <p>جبرا إبراهيم جبرا (1920 - 1994) — أديب وناقد ومترجم فلسطيني.</p>
   </header>
 
-  <nav>
-    <button onclick="goTo('text')">النص الأصلي</button>
-    <button onclick="goTo('ideas')">الأفكار والشرح</button>
-    <button onclick="goTo('vocab')">المفردات</button>
-    <button onclick="goTo('rhetoric')">الأساليب والبلاغة</button>
-    <button onclick="goTo('grammar')">الإعراب</button>
-    <button onclick="goTo('quiz')">أسئلة الفهم</button>
-  </nav>
+  <div class="card">
+    <h2>النص الأصلي</h2>
+    <p>«بعد ساعتين أو ثلاث، كان كل شيء قد اكتمل إلا الصور، أسرع عبده إلى البيت، ثم عاد ومعه ثلاث صور فيتوغرافية أو أربع كالحة من صور العائلة، لم تعجبني كثيراً، وعندها تذكرت كتاب أخي الإنجليزي. كان أخي غائباً مع أصحابه، وجئت بمقص أمي، ورحنا نقص الصور من الكتاب ورقة ورقة، ونلصقها على الشريط، حتى لم يبق من الكتاب إلا القصاصات، ولكي لا ينفضح أمرنا بشأنه، اقترح عبده أن نحرق تلك القصاصات، ونتخلص منها، وهذا بالضبط ما فعلنا، خرجنا إلى الزقاق، وأشعلنا النار فيها، وهكذا، في دقيقتين، أخفينا معالم سطونا على الكتاب، وأخذنا صندوق الدنيا إلى أصحابنا نفرجهم عليه، ونثير فيهم الدهشة والغيرة، سميناه السينما، «سينما ببلاش! سينما بلا مصاري!» هكذا كنا نصيح.»</p>
+  </div>
 
-  <div class="container">
-    <section id="text" class="card">
-      <h2>النص الأصلي</h2>
-      <div class="text-box">«بعد ساعتين أو ثلاث، كان كل شيء قد اكتمل إلا الصور، أسرع عبده إلى البيت، ثم عاد ومعه ثلاث صور فيتوغرافية أو أربع كالحة من صور العائلة، لم تعجبني كثيراً، وعندها تذكرت كتاب أخي الإنجليزي. كان أخي غائباً مع أصحابه، وجئت بمقص أمي، ورحنا نقص الصور من الكتاب ورقة ورقة، ونلصقها على الشريط، حتى لم يبق من الكتاب إلا القصاصات، ولكي لا ينفضح أمرنا بشأنه، اقترح عبده أن نحرق تلك القصاصات، ونتخلص منها، وهذا بالضبط ما فعلنا، خرجنا إلى الزقاق، وأشعلنا النار فيها، وهكذا، في دقيقتين، أخفينا معالم سطونا على الكتاب، وأخذنا صندوق الدنيا إلى أصحابنا نفرجهم عليه، ونثير فيهم الدهشة والغيرة، سميناه السينما، «سينما ببلاش! سينما بلا مصاري!» هكذا كنا نصيح.»</div>
-    </section>
+  <div class="card">
+    <h2>الأفكار والشرح</h2>
+    <div class="box"><strong>الفكرة العامة:</strong> نجاح الراوي وصديقه عبده في إكمال مشروع "صندوق الدنيا" من خلال الحصول على الصور من كتاب أخيه الإنجليزي، وعرضه على أصدقاء الحارة.</div>
+    <h3>الأفكار الرئيسة:</h3>
+    <ul>
+      <li>اكتمال صناعة صندوق الدنيا وبقاء مشكلة الصور.</li>
+      <li>إحضار عبده صوراً قديمة وعدم إعجاب الراوي بها.</li>
+      <li>استخدام صور كتاب يوسف الإنجليزي وحرق القصاصات لإخفاء الأثر.</li>
+      <li>عرض صندوق الدنيا على أطفال الحارة وتسميته بـ "السينما".</li>
+    </ul>
+  </div>
 
-    <section id="ideas" class="card">
-      <h2>الفكرة العامة والأفكار الرئيسة</h2>
-      <div class="box"><strong>الفكرة العامة:</strong> نجاح الراوي وصديقه عبده في إكمال مشروع "صندوق الدنيا" من خلال الحصول على الصور من كتاب أخيه الإنجليزي، ثم عرض مشروعهما على أصدقاء الحارة وإثارة إعجابهم.</div>
-      <h3>الأفكار الرئيسة:</h3>
-      <ul>
-        <li>اكتمال صناعة صندوق الدنيا وبقاء مشكلة الصور.</li>
-        <li>إحضار عبده بعض الصور وعدم إعجاب الراوي بها.</li>
-        <li>استخدام صور كتاب يوسف الإنجليزي.</li>
-        <li>إخفاء آثار تمزيق الكتاب بحرق القصاصات.</li>
-        <li>عرض صندوق الدنيا على أطفال الحارة.</li>
-        <li>تسمية المشروع بـ "السينما".</li>
-      </ul>
-      <h3>شرح الفقرة:</h3>
-      <p>بعد أن انتهى الراوي وعبده من صنع صندوق الدنيا، بقيت الصور فقط لإكمال المشروع. أحضر عبده صوراً قديمة من منزله، لكنها لم تنل إعجاب الراوي. لذلك تذكر الراوي كتاب أخيه يوسف الإنجليزي المليء بالصور، فاستغل غياب أخيه وقام مع عبده بقص الصور من الكتاب ولصقها على الشريط المخصص للصندوق. وبعد الانتهاء خافا من اكتشاف فعلتهما، فقررا حرق بقايا الأوراق للتخلص من الأدلة. ثم أخذا صندوق الدنيا إلى أصدقائهما، وعرضاه عليهم بكل فخر، وأطلقا عليه اسم "السينما".</p>
-    </section>
+  <div class="card">
+    <h2>المفردات واللغويات</h2>
+    <table>
+      <tr><th>الكلمة</th><th>معناها</th><th>الكلمة</th><th>مرادفها / ضدها</th></tr>
+      <tr><td>فيتوغرافية</td><td>فوتوغرافية</td><td>أسرع</td><td>مرادفها: هرع / ضدها: أبطأ</td></tr>
+      <tr><td>كالحة</td><td>عابسة أو غير جميلة</td><td>غائب</td><td>ضدها: حاضر</td></tr>
+      <tr><td>القصاصات</td><td>قطع صغيرة من الورق</td><td>أخفينا</td><td>ضدها: أظهرنا</td></tr>
+      <tr><td>ينفضح</td><td>ينكشف أمره</td><td>الدهشة</td><td>مرادفها: الاستغراب / ضدها: الاعتياد</td></tr>
+      <tr><td>الزقاق / سطونا</td><td>الطريق الضيق / اعتداؤنا</td><td>اكتمل</td><td>ضدها: نقص</td></tr>
+    </table>
+  </div>
 
-    <section id="vocab" class="card">
-      <h2>المفردات والمعاني واللغويات</h2>
-      <table>
-        <thead><tr><th>الكلمة</th><th>معناها</th></tr></thead>
-        <tbody>
-          <tr><td>فيتوغرافية</td><td>فوتوغرافية</td></tr>
-          <tr><td>كالحة</td><td>عابسة أو غير جميلة</td></tr>
-          <tr><td>القصاصات</td><td>قطع صغيرة من الورق</td></tr>
-          <tr><td>ينفضح</td><td>ينكشف أمره</td></tr>
-          <tr><td>الزقاق</td><td>الطريق الضيق</td></tr>
-          <tr><td>سطونا</td><td>اعتداؤنا أو أخذنا الشيء دون إذن</td></tr>
-          <tr><td>الدهشة</td><td>الاستغراب والإعجاب</td></tr>
-        </tbody>
-      </table>
-      <div class="grid-2">
-        <div>
-          <h3>المفرد والجمع</h3>
-          <table>
-            <thead><tr><th>المفرد</th><th>الجمع</th></tr></thead>
-            <tbody>
-              <tr><td>صورة</td><td>صور</td></tr>
-              <tr><td>كتاب</td><td>كتب</td></tr>
-              <tr><td>شريط</td><td>أشرطة</td></tr>
-              <tr><td>صديق</td><td>أصدقاء</td></tr>
-              <tr><td>قصاصة</td><td>قصاصات</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div>
-          <h3>المرادفات</h3>
-          <table>
-            <thead><tr><th>الكلمة</th><th>مرادفها</th></tr></thead>
-            <tbody>
-              <tr><td>أسرع</td><td>هرع</td></tr>
-              <tr><td>تذكرت</td><td>استحضرت</td></tr>
-              <tr><td>أشعلنا</td><td>أوقدنا</td></tr>
-              <tr><td>نفرجهم</td><td>نُطلعهم</td></tr>
-              <tr><td>الدهشة</td><td>الاستغراب</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-      <h3>الأضداد</h3>
-      <table>
-        <thead><tr><th>الكلمة</th><th>ضدها</th></tr></thead>
-        <tbody>
-          <tr><td>أسرع</td><td>أبطأ</td></tr>
-          <tr><td>غائب</td><td>حاضر</td></tr>
-          <tr><td>أخفينا</td><td>أظهرنا</td></tr>
-          <tr><td>الدهشة</td><td>الاعتياد</td></tr>
-          <tr><td>اكتمل</td><td>نقص</td></tr>
-        </tbody>
-      </table>
-    </section>
+  <div class="card">
+    <h2>الأساليب والبلاغة والدلالات</h2>
+    <div class="box"><strong>1. أسلوب السرد:</strong> "أسرع عبده إلى البيت، ثم عاد ومعه ثلاث صور..." — <strong>الغرض:</strong> سرد الأحداث وتسلسلها بشكل قصصي.</div>
+    <div class="box"><strong>2. أسلوب الحوار:</strong> "سينما ببلاش! سينما بلا مصاري!" — <strong>الغرض:</strong> إظهار الحماس وجذب الأطفال للمشاهدة.</div>
+    <div class="box"><strong>3. أسلوب النفي:</strong> "لم تعجبني كثيرًا." — <strong>الغرض:</strong> بيان عدم إعجاب الراوي بالصور التي أحضرها عبده.</div>
+    <div class="box"><strong>4. أسلوب الاستثناء:</strong> "حتى لم يبق من الكتاب إلا القصاصات." — <strong>الغرض:</strong> إبراز كثرة الصور التي قُصّت من الكتاب حتى لم يبق منه إلا القليل.</div>
+    <h3>الصور الفنية والدلالات:</h3>
+    <ul>
+      <li><strong>"أخفينا معالم سطونا على الكتاب":</strong> شبه تمزيق الكتاب بعملية السطو، ويدل على شعورهما بالذنب وخوفهما من العقاب.</li>
+      <li><strong>"تذكرت كتاب أخي الإنجليزي":</strong> يدل على ذكاء الراوي وسرعة إيجاد الحل.</li>
+      <li><strong>"نثير فيهم الدهشة والغيرة":</strong> يدل على اعتزازهما بما أنجزاه.</li>
+    </ul>
+  </div>
 
-    <section id="rhetoric" class="card">
-      <h2>الأساليب اللغوية والصور الفنية والدلالات</h2>
-      <h3>1. الأساليب اللغوية:</h3>
-      <div class="box"><strong>1. أسلوب السرد:</strong><br><strong>المثال:</strong> "أسرع عبده إلى البيت، ثم عاد ومعه ثلاث صور..."<br><strong>الغرض:</strong> سرد الأحداث وتسلسلها بشكل قصصي.</div>
-      <div class="box"><strong>2. أسلوب الحوار:</strong><br><strong>المثال:</strong> "سينما ببلاش! سينما بلا مصاري!"<br><strong>الغرض:</strong> إظهار الحماس وجذب الأطفال للمشاهدة.</div>
-      <div class="box"><strong>3. أسلوب النفي:</strong><br><strong>المثال:</strong> "لم تعجبني كثيرًا."<br><strong>الغرض:</strong> بيان عدم إعجاب الراوي بالصور التي أحضرها عبده.</div>
-      <div class="box"><strong>4. أسلوب الاستثناء:</strong><br><strong>المثال:</strong> "حتى لم يبق من الكتاب إلا القصاصات."<br><strong>الغرض:</strong> إبراز كثرة الصور التي قُصّت من الكتاب حتى لم يبق منه إلا القليل.</div>
+  <div class="card">
+    <h2>الإعراب التطبيقي</h2>
+    <h3>1. «حتى لم يبقَ من الكتابِ إلا القصاصاتُ»</h3>
+    <table>
+      <tr><th>الكلمة</th><th>الإعراب التفصيلي</th></tr>
+      <tr><td>حتى</td><td>حرف غاية وابتداء مبني على السكون لا محل له من الإعراب.</td></tr>
+      <tr><td>لم</td><td>حرف نفي وجزم وقلب مبني على السكون لا محل له من الإعراب.</td></tr>
+      <tr><td>يبقَ</td><td>فعل مضارع مجزوم بـ (لم) وعلامة جزمه حذف حرف العلة (الألف)، والفتحة دليل عليها.</td></tr>
+      <tr><td>من الكتابِ</td><td>من: حرف جر مبني على السكون وحُرّك بالفتح منعاً لالتقاء الساكنين. الكتابِ: اسم مجرور وعلامة جره الكسرة.</td></tr>
+      <tr><td>إلا</td><td>أداة استثناء ملغاة تفيد الحصر لا محل لها من الإعراب.</td></tr>
+      <tr><td>القصاصاتُ</td><td>فاعل مرفوع وعلامة رفعه الضمة الظاهرة على آخره.</td></tr>
+    </table>
 
-      <h3>2. الصور الفنية والبلاغية:</h3>
-      <div class="box"><strong>"أخفينا معالم سطونا على الكتاب":</strong> صورة تعبيرية تصور تمزيق الكتاب وكأنه عملية سطو أو سرقة.<br><strong>الدلالة:</strong> إحساس الطفلين بالذنب وخوفهما من اكتشاف الأمر.</div>
-      <div class="box"><strong>"سينما ببلاش! سينما بلا مصاري!":</strong> تعبير تصويري يعكس فرحة الطفلين واعتزازهما بنجاح مشروعهما.</div>
+    <h3>2. «أخذنا صندوقَ الدنيا إلى أصحابِنا»</h3>
+    <table>
+      <tr><th>الكلمة</th><th>الإعراب التفصيلي</th></tr>
+      <tr><td>أخذنا</td><td>أخذ: فعل ماضٍ مبني على السكون لاتصاله بنا الفاعلين، و(نا): ضمير متصل مبني في محل رفع فاعل.</td></tr>
+      <tr><td>صندوقَ</td><td>مفعول به منصوب وعلامة نصبه الفتحة الظاهرة، وهو مضاف.</td></tr>
+      <tr><td>الدنيا</td><td>مضاف إليه مجرور وعلامة جره الكسرة المقدرة على الألف منع من ظهورها التعذر.</td></tr>
+      <tr><td>إلى أصحابِنا</td><td>إلى: حرف جر. أصحابِ: اسم مجرور وعلامة جره الكسرة وهو مضاف، و(نا): ضمير متصل مبني في محل جر مضاف إليه.</td></tr>
+    </table>
+  </div>
 
-      <h3>3. الدلالات:</h3>
-      <table>
-        <thead><tr><th>العبارة</th><th>دلالتها</th></tr></thead>
-        <tbody>
-          <tr><td>تذكرت كتاب أخي الإنجليزي</td><td>يدل على ذكاء الراوي وسرعة إيجاد الحل.</td></tr>
-          <tr><td>حرق القصاصات</td><td>يدل على خوف الطفلين من العقاب.</td></tr>
-          <tr><td>أخفينا معالم سطونا على الكتاب</td><td>يدل على شعورهما بالخطأ الذي ارتكباه.</td></tr>
-          <tr><td>نثير فيهم الدهشة والغيرة</td><td>يدل على اعتزازهما بما أنجزاه.</td></tr>
-          <tr><td>سينما ببلاش</td><td>تدل على الحماس الشديد والرغبة في جذب الأطفال.</td></tr>
-        </tbody>
-      </table>
-    </section>
+  <div class="card">
+    <h2>أسئلة الفهم وإجاباتها</h2>
+    <p><strong>1. ماذا بقي ناقصاً بعد الانتهاء من صنع صندوق الدنيا؟</strong><br><span class="ans">الجواب: الصور.</span></p>
+    <p><strong>2. لماذا لم تعجب الراوي صور عبده؟</strong><br><span class="ans">الجواب: لأنها كانت قليلة وكالحة وغير مناسبة للمشروع.</span></p>
+    <p><strong>3. من أين حصل الراوي على الصور؟</strong><br><span class="ans">الجواب: من كتاب أخيه يوسف الإنجليزي.</span></p>
+    <p><strong>4. لماذا أحرق الطفلان القصاصات؟</strong><br><span class="ans">الجواب: حتى لا ينفضح أمرهما ويعرف أحد أنهما مزقا الكتاب.</span></p>
+    <p><strong>5. ماذا سمى الراوي وعبده صندوق الدنيا؟</strong><br><span class="ans">الجواب: السينما.</span></p>
+  </div>
 
-    <section id="grammar" class="card">
-      <h2>الإعراب التطبيقي</h2>
-      <h3>الجملة الأولى: «حتى لم يبقَ من الكتابِ إلا القصاصاتُ»</h3>
-      <table>
-        <thead><tr><th>الكلمة</th><th>الإعراب التفصيلي</th></tr></thead>
-        <tbody>
-          <tr><td>حتى</td><td>حرف غاية وابتداء مبني على السكون لا محل له من الإعراب.</td></tr>
+</div>
+</body>
+</html>
