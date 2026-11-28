@@ -3,129 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>درس: من سيرة جبرا - شرح وتحليل شامل</title>
+  <title>درس: من سيرة جبرا</title>
   <style>
-    :root {
-      --primary: #1e3a8a;
-      --secondary: #2563eb;
-      --accent: #f59e0b;
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #1e293b;
-      --muted: #64748b;
-      --border: #e2e8f0;
-    }
+    :root { --primary: #1e3a8a; --secondary: #2563eb; --accent: #f59e0b; --bg: #f8fafc; --text: #1e293b; --border: #e2e8f0; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.8;
-      padding-bottom: 50px;
-    }
-    header {
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      color: #fff;
-      text-align: center;
-      padding: 40px 20px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    }
-    header h1 { font-size: 2.2rem; margin-bottom: 10px; }
-    header p { font-size: 1.1rem; opacity: 0.9; max-width: 700px; margin: 0 auto; }
-    nav {
-      background: #fff;
-      padding: 12px 15px;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px;
-    }
-    nav button {
-      border: none;
-      cursor: pointer;
-      color: var(--primary);
-      background: #eff6ff;
-      padding: 7px 15px;
-      border-radius: 20px;
-      font-size: 0.95rem;
-      font-weight: 600;
-      font-family: inherit;
-      transition: 0.2s;
-    }
+    body { font-family: 'Segoe UI', Tahoma, sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; padding-bottom: 50px; }
+    header { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: #fff; text-align: center; padding: 35px 20px; }
+    header h1 { font-size: 2rem; margin-bottom: 8px; }
+    header p { font-size: 1.05rem; opacity: 0.95; max-width: 750px; margin: 0 auto; }
+    nav { background: #fff; padding: 12px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.08); display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+    nav button { border: none; cursor: pointer; color: var(--primary); background: #eff6ff; padding: 7px 14px; border-radius: 20px; font-size: 0.95rem; font-weight: 600; font-family: inherit; }
     nav button:hover { background: var(--secondary); color: #fff; }
-    .container { max-width: 950px; margin: 25px auto; padding: 0 15px; }
-    .card {
-      background: var(--card);
-      border-radius: 12px;
-      padding: 25px;
-      margin-bottom: 25px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
-      border: 1px solid var(--border);
-      scroll-margin-top: 75px;
-    }
-    .card h2 {
-      color: var(--primary);
-      border-right: 5px solid var(--accent);
-      padding-right: 12px;
-      margin-bottom: 18px;
-      font-size: 1.45rem;
-    }
-    .card h3 { color: var(--secondary); margin: 18px 0 10px; font-size: 1.15rem; }
-    .text-box {
-      background: #fffbeb;
-      border: 1px solid #fde68a;
-      border-right: 5px solid var(--accent);
-      padding: 20px;
-      border-radius: 8px;
-      font-size: 1.15rem;
-      color: #0f172a;
-      text-align: justify;
-    }
-    .highlight-box {
-      background: #eff6ff;
-      border-right: 4px solid var(--secondary);
-      padding: 15px;
-      border-radius: 8px;
-      margin-bottom: 12px;
-    }
-    ul { padding-right: 22px; }
-    li { margin-bottom: 8px; }
-    table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 1rem; }
-    th, td { border: 1px solid var(--border); padding: 12px 15px; text-align: right; }
-    th { background-color: var(--primary); color: #fff; }
-    tr:nth-child(even) { background-color: #f8fafc; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-    .q-item { border: 1px solid var(--border); border-radius: 8px; padding: 15px; margin-bottom: 12px; background: #fcfcfc; }
-    .q-title { font-weight: bold; color: var(--primary); margin-bottom: 10px; }
-    .btn-answer {
-      background: var(--secondary);
-      color: #fff;
-      border: none;
-      padding: 7px 15px;
-      border-radius: 6px;
-      cursor: pointer;
-      font-size: 0.9rem;
-      transition: 0.2s;
-    }
-    .btn-answer:hover { background: var(--primary); }
-    .answer-text {
-      display: none;
-      margin-top: 10px;
-      padding: 10px 14px;
-      background: #dcfce7;
-      color: #166534;
-      border-radius: 6px;
-      font-weight: 600;
-    }
-    footer { text-align: center; color: var(--muted); margin-top: 40px; font-size: 0.95rem; }
+    .container { max-width: 920px; margin: 25px auto; padding: 0 15px; }
+    .card { background: #fff; border-radius: 12px; padding: 24px; margin-bottom: 22px; box-shadow: 0 2px 10px rgba(0,0,0,0.04); border: 1px solid var(--border); scroll-margin-top: 75px; }
+    .card h2 { color: var(--primary); border-right: 5px solid var(--accent); padding-right: 12px; margin-bottom: 16px; font-size: 1.4rem; }
+    .card h3 { color: var(--secondary); margin: 16px 0 10px; font-size: 1.15rem; }
+    .text-box { background: #fffbeb; border: 1px solid #fde68a; border-right: 5px solid var(--accent); padding: 18px; border-radius: 8px; font-size: 1.15rem; text-align: justify; }
+    .box { background: #eff6ff; border-right: 4px solid var(--secondary); padding: 14px; border-radius: 8px; margin-bottom: 12px; }
+    ul { padding-right: 22px; } li { margin-bottom: 6px; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+    th, td { border: 1px solid var(--border); padding: 10px 14px; text-align: right; }
+    th { background: var(--primary); color: #fff; } tr:nth-child(even) { background: #f8fafc; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .q-item { border: 1px solid var(--border); border-radius: 8px; padding: 14px; margin-bottom: 12px; background: #fcfcfc; }
+    .q-title { font-weight: bold; color: var(--primary); margin-bottom: 8px; }
+    .btn-ans { background: var(--secondary); color: #fff; border: none; padding: 6px 14px; border-radius: 6px; cursor: pointer; font-size: 0.9rem; }
+    .ans-text { display: none; margin-top: 10px; padding: 10px; background: #dcfce7; color: #166534; border-radius: 6px; font-weight: 600; }
+    footer { text-align: center; color: #64748b; margin-top: 30px; }
   </style>
 </head>
 <body>
-
   <header>
     <h1>درس: من سيرة جبرا</h1>
     <p>جبرا إبراهيم جبرا (1920 - 1994) — أديب وناقد ومترجم فلسطيني، يُعد من أبرز الأدباء العرب في القرن العشرين، كتب الرواية والقصة والسيرة الذاتية.</p>
@@ -141,19 +48,14 @@
   </nav>
 
   <div class="container">
-
     <section id="text" class="card">
       <h2>النص الأصلي</h2>
-      <div class="text-box">
-        «بعد ساعتين أو ثلاث، كان كل شيء قد اكتمل إلا الصور، أسرع عبده إلى البيت، ثم عاد ومعه ثلاث صور فيتوغرافية أو أربع كالحة من صور العائلة، لم تعجبني كثيراً، وعندها تذكرت كتاب أخي الإنجليزي. كان أخي غائباً مع أصحابه، وجئت بمقص أمي، ورحنا نقص الصور من الكتاب ورقة ورقة، ونلصقها على الشريط، حتى لم يبق من الكتاب إلا القصاصات، ولكي لا ينفضح أمرنا بشأنه، اقترح عبده أن نحرق تلك القصاصات، ونتخلص منها، وهذا بالضبط ما فعلنا، خرجنا إلى الزقاق، وأشعلنا النار فيها، وهكذا، في دقيقتين، أخفينا معالم سطونا على الكتاب، وأخذنا صندوق الدنيا إلى أصحابنا نفرجهم عليه، ونثير فيهم الدهشة والغيرة، سميناه السينما، «سينما ببلاش! سينما بلا مصاري!» هكذا كنا نصيح.»
-      </div>
+      <div class="text-box">«بعد ساعتين أو ثلاث، كان كل شيء قد اكتمل إلا الصور، أسرع عبده إلى البيت، ثم عاد ومعه ثلاث صور فيتوغرافية أو أربع كالحة من صور العائلة، لم تعجبني كثيراً، وعندها تذكرت كتاب أخي الإنجليزي. كان أخي غائباً مع أصحابه، وجئت بمقص أمي، ورحنا نقص الصور من الكتاب ورقة ورقة، ونلصقها على الشريط، حتى لم يبق من الكتاب إلا القصاصات، ولكي لا ينفضح أمرنا بشأنه، اقترح عبده أن نحرق تلك القصاصات، ونتخلص منها، وهذا بالضبط ما فعلنا، خرجنا إلى الزقاق، وأشعلنا النار فيها، وهكذا، في دقيقتين، أخفينا معالم سطونا على الكتاب، وأخذنا صندوق الدنيا إلى أصحابنا نفرجهم عليه، ونثير فيهم الدهشة والغيرة، سميناه السينما، «سينما ببلاش! سينما بلا مصاري!» هكذا كنا نصيح.»</div>
     </section>
 
     <section id="ideas" class="card">
       <h2>الفكرة العامة والأفكار الرئيسة</h2>
-      <div class="highlight-box">
-        <strong>الفكرة العامة:</strong> نجاح الراوي وصديقه عبده في إكمال مشروع "صندوق الدنيا" من خلال الحصول على الصور من كتاب أخيه الإنجليزي، ثم عرض مشروعهما على أصدقاء الحارة وإثارة إعجابهم.
-      </div>
+      <div class="box"><strong>الفكرة العامة:</strong> نجاح الراوي وصديقه عبده في إكمال مشروع "صندوق الدنيا" من خلال الحصول على الصور من كتاب أخيه الإنجليزي، ثم عرض مشروعهما على أصدقاء الحارة وإثارة إعجابهم.</div>
       <h3>الأفكار الرئيسة:</h3>
       <ul>
         <li>اكتمال صناعة صندوق الدنيا وبقاء مشكلة الصور.</li>
@@ -164,9 +66,7 @@
         <li>تسمية المشروع بـ "السينما".</li>
       </ul>
       <h3>شرح الفقرة:</h3>
-      <p>
-        بعد أن انتهى الراوي وعبده من صنع صندوق الدنيا، بقيت الصور فقط لإكمال المشروع. أحضر عبده صوراً قديمة من منزله، لكنها لم تنل إعجاب الراوي. لذلك تذكر الراوي كتاب أخيه يوسف الإنجليزي المليء بالصور، فاستغل غياب أخيه وقام مع عبده بقص الصور من الكتاب ولصقها على الشريط المخصص للصندوق. وبعد الانتهاء خافا من اكتشاف فعلتهما، فقررا حرق بقايا الأوراق للتخلص من الأدلة. ثم أخذا صندوق الدنيا إلى أصدقائهما، وعرضاه عليهم بكل فخر، وأطلقا عليه اسم "السينما".
-      </p>
+      <p>بعد أن انتهى الراوي وعبده من صنع صندوق الدنيا، بقيت الصور فقط لإكمال المشروع. أحضر عبده صوراً قديمة من منزله، لكنها لم تنل إعجاب الراوي. لذلك تذكر الراوي كتاب أخيه يوسف الإنجليزي المليء بالصور، فاستغل غياب أخيه وقام مع عبده بقص الصور من الكتاب ولصقها على الشريط المخصص للصندوق. وبعد الانتهاء خافا من اكتشاف فعلتهما، فقررا حرق بقايا الأوراق للتخلص من الأدلة. ثم أخذا صندوق الدنيا إلى أصدقائهما، وعرضاه عليهم بكل فخر، وأطلقا عليه اسم "السينما".</p>
     </section>
 
     <section id="vocab" class="card">
@@ -183,7 +83,6 @@
           <tr><td>الدهشة</td><td>الاستغراب والإعجاب</td></tr>
         </tbody>
       </table>
-
       <div class="grid-2">
         <div>
           <h3>المفرد والجمع</h3>
@@ -212,7 +111,6 @@
           </table>
         </div>
       </div>
-
       <h3>الأضداد</h3>
       <table>
         <thead><tr><th>الكلمة</th><th>ضدها</th></tr></thead>
@@ -228,32 +126,33 @@
 
     <section id="rhetoric" class="card">
       <h2>الأساليب اللغوية والصور الفنية والدلالات</h2>
-      
       <h3>1. الأساليب اللغوية:</h3>
-      <div class="highlight-box">
-        <strong>1. أسلوب السرد:</strong><br>
-        <strong>المثال:</strong> "أسرع عبده إلى البيت، ثم عاد ومعه ثلاث صور..."<br>
-        <strong>الغرض:</strong> سرد الأحداث وتسلسلها بشكل قصصي.
-      </div>
-      <div class="highlight-box">
-        <strong>2. أسلوب الحوار:</strong><br>
-        <strong>المثال:</strong> "سينما ببلاش! سينما بلا مصاري!"<br>
-        <strong>الغرض:</strong> إظهار الحماس وجذب الأطفال للمشاهدة.
-      </div>
-      <div class="highlight-box">
-        <strong>3. أسلوب النفي:</strong><br>
-        <strong>المثال:</strong> "لم تعجبني كثيرًا."<br>
-        <strong>الغرض:</strong> بيان عدم إعجاب الراوي بالصور التي أحضرها عبده.
-      </div>
-      <div class="highlight-box">
-        <strong>4. أسلوب الاستثناء:</strong><br>
-        <strong>المثال:</strong> "حتى لم يبق من الكتاب إلا القصاصات."<br>
-        <strong>الغرض:</strong> إبراز كثرة الصور التي قُصّت من الكتاب حتى لم يبق منه إلا القليل.
-      </div>
+      <div class="box"><strong>1. أسلوب السرد:</strong><br><strong>المثال:</strong> "أسرع عبده إلى البيت، ثم عاد ومعه ثلاث صور..."<br><strong>الغرض:</strong> سرد الأحداث وتسلسلها بشكل قصصي.</div>
+      <div class="box"><strong>2. أسلوب الحوار:</strong><br><strong>المثال:</strong> "سينما ببلاش! سينما بلا مصاري!"<br><strong>الغرض:</strong> إظهار الحماس وجذب الأطفال للمشاهدة.</div>
+      <div class="box"><strong>3. أسلوب النفي:</strong><br><strong>المثال:</strong> "لم تعجبني كثيرًا."<br><strong>الغرض:</strong> بيان عدم إعجاب الراوي بالصور التي أحضرها عبده.</div>
+      <div class="box"><strong>4. أسلوب الاستثناء:</strong><br><strong>المثال:</strong> "حتى لم يبق من الكتاب إلا القصاصات."<br><strong>الغرض:</strong> إبراز كثرة الصور التي قُصّت من الكتاب حتى لم يبق منه إلا القليل.</div>
 
       <h3>2. الصور الفنية والبلاغية:</h3>
-      <div class="highlight-box">
-        <strong>"أخفينا معالم سطونا على الكتاب":</strong> صورة تعبيرية تصور تمزيق الكتاب وكأنه عملية سطو أو سرقة.<br>
-        <strong>الدلالة:</strong> إحساس الطفلين بالذنب وخوفهما من اكتشاف الأمر.
-      </div>
-      <div class="highlight-box">
+      <div class="box"><strong>"أخفينا معالم سطونا على الكتاب":</strong> صورة تعبيرية تصور تمزيق الكتاب وكأنه عملية سطو أو سرقة.<br><strong>الدلالة:</strong> إحساس الطفلين بالذنب وخوفهما من اكتشاف الأمر.</div>
+      <div class="box"><strong>"سينما ببلاش! سينما بلا مصاري!":</strong> تعبير تصويري يعكس فرحة الطفلين واعتزازهما بنجاح مشروعهما.</div>
+
+      <h3>3. الدلالات:</h3>
+      <table>
+        <thead><tr><th>العبارة</th><th>دلالتها</th></tr></thead>
+        <tbody>
+          <tr><td>تذكرت كتاب أخي الإنجليزي</td><td>يدل على ذكاء الراوي وسرعة إيجاد الحل.</td></tr>
+          <tr><td>حرق القصاصات</td><td>يدل على خوف الطفلين من العقاب.</td></tr>
+          <tr><td>أخفينا معالم سطونا على الكتاب</td><td>يدل على شعورهما بالخطأ الذي ارتكباه.</td></tr>
+          <tr><td>نثير فيهم الدهشة والغيرة</td><td>يدل على اعتزازهما بما أنجزاه.</td></tr>
+          <tr><td>سينما ببلاش</td><td>تدل على الحماس الشديد والرغبة في جذب الأطفال.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="grammar" class="card">
+      <h2>الإعراب التطبيقي</h2>
+      <h3>الجملة الأولى: «حتى لم يبقَ من الكتابِ إلا القصاصاتُ»</h3>
+      <table>
+        <thead><tr><th>الكلمة</th><th>الإعراب التفصيلي</th></tr></thead>
+        <tbody>
+          <tr><td>حتى</td><td>حرف غاية وابتداء مبني على السكون لا محل له من الإعراب.</td></tr>
