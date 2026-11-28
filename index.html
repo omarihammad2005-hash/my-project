@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>درس: من سيرة جبرا - شرح وتحليل شامل</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --secondary: #2563eb;
+      --accent: #f59e0b;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      padding-bottom: 50px;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    nav {
+      background: #fff;
+      padding: 12px 15px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--primary);
+      background: #eff6ff;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    nav a:hover {
+      background: var(--secondary);
+      color: #fff;
+    }
+    .container {
+      max-width: 950px;
+      margin: 25px auto;
+      padding: 0 15px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 25px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+      border: 1px solid var(--border);
+    }
+    .card h2 {
+      color: var(--primary);
+      border-right: 5px solid var(--accent);
+      padding-right: 12px;
+      margin-bottom: 18px;
+      font-size: 1.45rem;
+    }
+    .card h3 {
+      color: var(--secondary);
+      margin: 18px 0 10px;
+      font-size: 1.15rem;
+    }
+    .text-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-right: 5px solid var(--accent);
+      padding: 20px;
+      border-radius: 8px;
+      font-size: 1.15rem;
+      color: #0f172a;
+      text-align: justify;
+    }
+    .highlight-box {
+      background: #eff6ff;
+      border-right: 4px solid var(--secondary);
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+    ul {
+      padding-right: 22px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+      font-size: 1rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 12px 15px;
+      text-align: right;
+    }
+    th {
+      background-color: var(--primary);
+      color: #fff;
+    }
+    tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .q-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 12px;
+      background: #fcfcfc;
+    }
+    .q-title {
+      font-weight: bold;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+    .btn-answer {
+      background: var(--secondary);
+      color: #fff;
+      border: none;
+      padding: 7px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: 0.2s;
+    }
+    .btn-answer:hover {
+      background: var(--primary);
+    }
+    .answer-text {
+      display: none;
+      margin-top: 10px;
+      padding: 10px 14px;
+      background: #dcfce7;
+      color: #166534;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .badge-neg {
+      background: #fee2e2;
+      border-right: 4px solid #ef4444;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .badge-pos {
+      background: #dcfce7;
+      border-right: 4px solid #22c55e;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      margin-top: 40px;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>درس: من سيرة جبرا</h1>
+    <p>جبرا إبراهيم جبرا (1920 - 1994) — أديب وناقد ومترجم فلسطيني، يُعد من أبرز الأدباء العرب في القرن العشرين، كتب الرواية والقصة والسيرة الذاتية.</p>
+  </header>
+
+  <nav>
+    <a href="#text">النص الأصلي</a>
+    <a href="#ideas">الأفكار والشرح</a>
+    <a href="#vocab">المفردات</a>
+    <a href="#rhetoric">الأساليب والبلاغة</a>
+    <a href="#values">العاطفة والقيم</a>
+    <a href="#grammar">الإعراب</a>
+    <a href="#quiz">أسئلة الفهم</a>
+  </nav>
+
+  <div class="container">
+
+    <!-- النص الأصلي -->
+    <section id="text" class="card">
+      <h2>النص الأصلي</h2>
+      <div class="text-box">
+        «بعد ساعتين أو ثلاث، كان كل شيء قد اكتمل إلا الصور، أسرع عبده إلى البيت، ثم عاد ومعه ثلاث صور فيتوغرافية أو أربع كالحة من صور العائلة، لم تعجبني كثيراً، وعندها تذكرت كتاب أخي الإنجليزي. كان أخي غائباً مع أصحابه، وجئت بمقص أمي، ورحنا نقص الصور من الكتاب ورقة ورقة، ونلصقها على الشريط، حتى لم يبق من الكتاب إلا القصاصات، ولكي لا ينفضح أمرنا بشأنه، اقترح عبده أن نحرق تلك القصاصات، ونتخلص منها، وهذا بالضبط ما فعلنا، خرجنا إلى الزقاق، وأشعلنا النار فيها، وهكذا، في دقيقتين، أخفينا معالم سطونا على الكتاب، وأخذنا صندوق الدنيا إلى أصحابنا نفرجهم عليه، ونثير فيهم الدهشة والغيرة، سميناه السينما، «سينما ببلاش! سينما بلا مصاري!» هكذا كنا نصيح.»
+      </div>
+    </section>
+
+    <!-- الأفكار والشرح -->
+    <section id="ideas" class="card">
+      <h2>الفكرة العامة والأفكار الرئيسة</h2>
+      <div class="highlight-box">
+        <strong>الفكرة العامة:</strong> نجاح الراوي وصديقه عبده في إكمال مشروع "صندوق الدنيا" من خلال الحصول على الصور من كتاب أخيه الإنجليزي، ثم عرض مشروعهما على أصدقاء الحارة وإثارة إعجابهم.
+      </div>
+      <h3>الأفكار الرئيسة:</h3>
+      <ul>
+        <li>اكتمال صناعة صندوق الدنيا وبقاء مشكلة الصور.</li>
+        <li>إحضار عبده بعض الصور وعدم إعجاب الراوي بها.</li>
+        <li>استخدام صور كتاب يوسف الإنجليزي.</li>
+        <li>إخفاء آثار تمزيق الكتاب بحرق القصاصات.</li>
+        <li>عرض صندوق الدنيا على أطفال الحارة.</li>
+        <li>تسمية المشروع بـ "السينما".</li>
+      </ul>
+      <h3>شرح الفقرة:</h3>
+      <p>
+        بعد أن انتهى الراوي وعبده من صنع صندوق الدنيا، بقيت الصور فقط لإكمال المشروع. أحضر عبده صوراً قديمة من منزله، لكنها لم تنل إعجاب الراوي. لذلك تذكر الراوي كتاب أخيه يوسف الإنجليزي المليء بالصور، فاستغل غياب أخيه وقام مع عبده بقص الصور من الكتاب ولصقها على الشريط المخصص للصندوق. وبعد الانتهاء خافا من اكتشاف فعلتهما، فقررا حرق بقايا الأوراق للتخلص من الأدلة. ثم أخذا صندوق الدنيا إلى أصدقائهما، وعرضاه عليهم بكل فخر، وأطلقا عليه اسم "السينما".
+      </p>
+    </section>
+
+    <!-- المفردات والمعاني -->
+    <section id="vocab" class="card">
+      <h2>المفردات والمعاني واللغويات</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>الكلمة</th>
+            <th>معناها</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>فيتوغرافية</td><td>فوتوغرافية</td></tr>
+          <tr><td>كالحة</td><td>عابسة أو غير جميلة</td></tr>
+          <tr><td>القصاصات</td><td>قطع صغيرة من الورق</td></tr>
+          <tr><td>ينفضح</td><td>ينكشف أمره</td></tr>
+          <tr><td>الزقاق</td><td>الطريق الضيق</td></tr>
+          <tr><td>سطونا</td><td>اعتداؤنا أو أخذنا الشيء دون إذن</td></tr>
+          <tr><td>الدهشة</td><td>الاستغراب والإعجاب</td></tr>
+        </tbody>
+      </table>
+
+      <div class="grid-2">
+        <div>
+          <h3>المفرد والجمع</h3>
+          <table>
+            <thead><tr><th>المفرد</th><th>الجمع</th></tr></thead>
+            <tbody>
+              <tr><td>صورة</td><td>صور</td></tr>
+              <tr><td>كتاب</td><td>كتب</td></tr>
+              <tr><td>شريط</td><td>أشرطة</td></tr>
+              <tr><td>صديق</td><td>أصدقاء</td></tr>
+              <tr><td>قصاصة</td><td>قصاصات</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <h3>المرادفات</h3>
+          <table>
+            <thead><tr><th>الكلمة</th><th>مرادفها</th></tr></thead>
+            <tbody>
+              <tr><td>أسرع</td><td>هرع</td></tr>
+              <tr><td>تذكرت</td><td>استحضرت</td></tr>
+              <tr><td>أشعلنا</td><td>أوقدنا</td></tr>
+              <tr><td>نفرجهم</td><td>نُطلعهم</td></tr>
+              <tr><td>الدهشة</td><td>الاستغراب</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <h3>الأضداد</h3>
+      <table>
+        <thead><tr><th>الكلمة</th><th>ضدها</th></tr></thead>
+        <tbody>
+          <tr><td>أسرع</td><td>أبطأ</td></tr>
+          <tr><td>غائب</td><td>حاضر</td></tr>
+          <tr><td>أخفينا</td><td>أظهرنا</td></tr>
+          <tr><td>الدهشة</td><td>الاعتياد</td></tr>
+          <tr><td>اكتمل</td><td>نقص</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- الأساليب والبلاغة والدلالات -->
+    <section id="rhetoric" class="card">
+      <h2>الأساليب اللغوية والصور الفنية والدلالات</h2>
+      
+      <h3>1. الأساليب اللغوية:</h3>
+      <ul>
+        <li><strong>أسلوب الحوار:</strong> <em>"سينما ببلاش! سينما بلا مصاري!"</em> — <strong>الغرض البلاغي:</strong> جذب الأطفال وإظهار الحماس والفرح.</li>
+        <li><strong>أسلوب السرد:</strong> يسود الفقرة كلها من خلال تسلسل الأحداث بشكل قصصي.</li>
+        <li><strong>أسلوب التعجب:</strong> غير مباشر من خلال التعبير عن الدهشة والإعجاب بالمشروع.</li>
+        <li><strong>أسلوب النداء:</strong> لا يوجد في الفقرة.</li>
+      </ul>
+
+      <h3>2. الصور الفنية والبلاغية:</h3>
+      <div class="highlight-box">
+        <strong>"أخفينا معالم سطونا على الكتاب":</strong> صورة تعبيرية تصور تمزيق الكتاب وكأنه عملية سطو أو سرقة.<br>
+        <strong>الدلالة:</strong> إحساس الطفلين بالذنب وخوفهما من اكتشاف الأمر.
